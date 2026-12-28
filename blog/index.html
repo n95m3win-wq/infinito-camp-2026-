@@ -68,9 +68,20 @@ padding:16px 18px;box-shadow:var(--shadow);text-decoration:none;color:var(--ink)
 <a class="back-link" href="../index.html">← トップページへ戻る</a>
 
 <div class="post-list">
+<a class="post-card" id="januaryPromo" href="../index.html#januaryPromo">
+<div class="date">2026.12.28</div>
+<div class="title">🎁 1月入会キャンペーン</div>
+<div class="desc">1月15日（金）までにお申し込み、1月中にレッスンを開始される方は、入会金2,000THBが無料。ユニフォームもプレゼントします。</div>
+</a>
+<!-- 上のキャンペーンは2027年1月15日を過ぎると自動で非表示になります -->
+<script>
+if (Date.now() >= Date.parse("2027-01-16T00:00:00+07:00")) {
+  document.getElementById("januaryPromo").style.display = "none";
+}
+</script>
 <a class="post-card" href="fuyu-camp-1214.html">
 <div class="date">2026.10.13</div>
-<div class="title">🎄 冬休みキッズ体操＆アクロバット集中キャンプ2026</div>
+<div class="title">【終了】🎄 冬休みキッズ体操＆アクロバット集中キャンプ2026</div>
 <div class="desc">12月14日〜25日の平日10日間開催。半日・1日単位から参加でき、5日以上のご参加でお得なまとめ割もあります。</div>
 </a>
 <a class="post-card" href="aki-camp-2026.html">
@@ -80,7 +91,7 @@ padding:16px 18px;box-shadow:var(--shadow);text-decoration:none;color:var(--ink)
 </a>
 <a class="post-card" href="taiken-0826.html">
 <div class="date">2026.08.26</div>
-<div class="title">【3歳〜5歳限定】9月開講に先駆けて無料体験会を開催します！</div>
+<div class="title">【終了】【3歳〜5歳限定】9月開講に先駆けて無料体験会を開催します！</div>
 <div class="desc">9月からの有料クラス開講に先駆け、この機会限定で無料体験できます。</div>
 </a>
 </div>
